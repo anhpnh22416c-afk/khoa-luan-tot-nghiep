@@ -1,0 +1,15 @@
+# venv
+.venv/
+__pycache__/
+*.pyc
+
+# ultralytics runs
+runs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# caches
+tts_cache/
+*.mp3
